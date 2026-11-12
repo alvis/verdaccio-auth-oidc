@@ -1,0 +1,25 @@
+name: Preview
+
+on:
+  workflow_dispatch:
+    inputs:
+      phase:
+        description: phase added to the version
+        type: choice
+        options:
+          - none
+          - alpha
+          - beta
+          - rc
+          - next
+        default: none
+
+jobs:
+  preview:
+    permissions:
+      # create the GitHub prerelease
+      contents: write
+    uses: alvis/presetter/.github/workflows/publish.yaml@v10.0.0
+    with:
+      mode: preview
+      phase: ${{ inputs.phase }}
