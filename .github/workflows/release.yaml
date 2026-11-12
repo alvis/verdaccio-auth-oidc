@@ -1,0 +1,20 @@
+name: Release
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  release:
+    permissions:
+      # push the tag and write the GitHub release
+      contents: write
+      # find the Release PR the commit was merged from
+      pull-requests: read
+      # npmjs trusted publishing
+      id-token: write
+    uses: alvis/presetter/.github/workflows/publish.yaml@v10.0.0
+    secrets:
+      # trusted publishing goes first; the token covers a package's first version
+      registry-tokens: https://registry.npmjs.org=${{ secrets.NPM_TOKEN }}

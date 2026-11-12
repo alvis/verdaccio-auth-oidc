@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="13 0 400 400" role="img" aria-labelledby="title desc">
+  <title id="title">verdaccio-auth-oidc</title>
+  <desc id="desc">Minimal green V with a detached orange verification token. Inspired by the Verdaccio logo, MDCX and Amino.</desc>
+  <defs>
+    <linearGradient id="verdant" x1="72" y1="75" x2="254" y2="348" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A6C68B"/>
+      <stop offset=".55" stop-color="#648B5C"/>
+      <stop offset="1" stop-color="#28573E"/>
+    </linearGradient>
+    <linearGradient id="amber" x1="254" y1="53" x2="359" y2="166" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFAA45"/>
+      <stop offset="1" stop-color="#F47C25"/>
+    </linearGradient>
+    <mask id="verified" maskUnits="userSpaceOnUse" x="210" y="48" width="182" height="125">
+      <rect x="210" y="48" width="182" height="125" fill="white"/>
+      <path d="M276 111 L292 127 L330 90" fill="none" stroke="black" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+    </mask>
+  </defs>
+  <path fill="url(#verdant)" d="M86 72 H118 C142 72 158 83 171 107 L216 188 Q218 193 225 193 H308 Q326 193 317 210 L266 307 C251 335 229 349 200 349 C172 349 151 335 136 307 L46 140 C26 104 48 72 86 72 Z"/>
+  <path fill="url(#amber)" mask="url(#verified)" d="M286 52 H370 Q392 52 383 71 L339 151 Q330 168 312 168 H232 Q208 168 218 148 L262 67 Q270 52 286 52 Z"/>
+</svg>
