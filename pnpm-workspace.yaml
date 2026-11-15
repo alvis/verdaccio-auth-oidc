@@ -1,4 +1,6 @@
 allowBuilds:
+  # only prints a funding message; comes from Verdaccio 6.1.0, an e2e test target
+  core-js: false
   esbuild: true
   unrs-resolver: true
 minimumReleaseAgeExclude:
