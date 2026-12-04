@@ -20,3 +20,6 @@ permissions:
 jobs:
   quality:
     uses: alvis/presetter/.github/workflows/quality.yaml@v10.0.0
+    with:
+      # boots real Verdaccio installs against the built plugin
+      end-to-end-test-script: test:e2e
