@@ -52,10 +52,14 @@
     "test:coverage": "run test:coverage --",
     "test:watch": "run test:watch --"
   },
-  "dependencies": {},
+  "dependencies": {
+    "jose": "^6.2.17",
+    "xception": "^9.1.0"
+  },
   "devDependencies": {
     "@presetter/preset-esm": "^10.0.0",
     "@presetter/preset-strict": "^10.0.0",
+    "@types/express": "^5.0.6",
     "@types/node": "^26.6.0",
     "@vitest/coverage-v8": "^5.1.0",
     "presetter": "^10.0.0",
